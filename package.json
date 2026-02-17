@@ -1,0 +1,23 @@
+{
+  "name": "mi-lambda",
+  "version": "1.0.0",
+  "description": "AWS Lambda function",
+  "main": "handler.js",
+  "type": "module",
+  "scripts": {
+    "start": "node handler.js"
+  },
+  "keywords": [
+    "aws",
+    "lambda",
+    "serverless"
+  ],
+  "author": "Developer <dev@example.com>",
+  "license": "MIT",
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "aws-lambda": "^1.0.0"
+  }
+}
